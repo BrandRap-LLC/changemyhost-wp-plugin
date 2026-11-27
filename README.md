@@ -1,5 +1,7 @@
 # Change My Host — WordPress Pre-Migration Speed & Host Check Plugin
 
+[![Change My Host Grade](https://changemyhost.com/api/badge?site=changemyhost.com)](https://changemyhost.com/audit/?site=changemyhost.com)
+
 Lightweight, read-only WordPress plugin (`v1.0.1`) that adds **Tools → Host & Migration Check** inside `wp-admin`.
 
 ## What It Checks
