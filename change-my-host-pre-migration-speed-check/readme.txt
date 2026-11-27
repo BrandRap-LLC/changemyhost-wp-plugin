@@ -1,8 +1,8 @@
 === Change My Host — Pre-Migration & Speed Check ===
-Contributors: changemyhost
+Contributors: brandrap
 Tags: migration, hosting, dns, speed, security
 Requires at least: 6.0
-Tested up to: 6.7
+Tested up to: 7.1
 Requires PHP: 7.4
 Stable tag: 1.0.0
 License: GPLv2 or later
@@ -31,7 +31,7 @@ This plugin never phones home in the background. When an administrator explicitl
 
 == Installation ==
 
-1. Upload the `changemyhost-migration-check` folder to `/wp-content/plugins/`, or upload `changemyhost-migration-check.zip` in **Plugins -> Add New -> Upload Plugin**.
+1. Upload the `change-my-host-pre-migration-speed-check` folder to `/wp-content/plugins/`, or upload `change-my-host-pre-migration-speed-check.zip` in **Plugins -> Add New -> Upload Plugin**.
 2. Activate the plugin through the **Plugins** menu in WordPress.
 3. Open **Tools -> Host & Migration Check** inside wp-admin.
 

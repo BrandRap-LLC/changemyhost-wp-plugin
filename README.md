@@ -5,5 +5,5 @@ Read-only WordPress.org-ready plugin adding **Tools → Host & Migration Check**
 ## Package
 
 ```sh
-mkdir -p dist && cd changemyhost-migration-check && zip -r ../dist/changemyhost-migration-check.zip .
+mkdir -p dist && cd change-my-host-pre-migration-speed-check && zip -r ../dist/change-my-host-pre-migration-speed-check.zip .
 ```
